@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-19",
+ "updated": "2026-12-01",
  "scholar_id": "qOtlP1AAAAAJ",
- "citations": 5589,
+ "citations": 5620,
  "h_index": 38,
  "i10_index": 108,
  "papers": [
@@ -31,6 +31,17 @@
    "cites": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:43bX7VzcjpAC",
    "areas": []
+  },
+  {
+   "title": "ECG Characterization via Autocorrelation and Embedded Machine Learning for Classification of Sinus Rhythm and Atrial Fibrillation",
+   "authors": "JA Ferreira Filho, ODSM Gomes, MJ Rovai, A Bernardi, RM Do Carmo, ...",
+   "venue": "IEEE Access",
+   "year": "2026",
+   "cites": 0,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:WC23djZS0W4C",
+   "areas": [
+    "tinyml"
+   ]
   },
   {
    "title": "SNeuron: Learnable Structural Neuron Gating for Energy-Efficient Embedded AI",
@@ -201,7 +212,7 @@
    "authors": "EE Namugenyi, J Sansa Otim, M Zennaro, S Wolthusen, M Nsabagwa",
    "venue": "Frontiers in the Internet of Things 4, 1520653",
    "year": "2025",
-   "cites": 5,
+   "cites": 6,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:0CzhzZyukY4C",
    "areas": []
   },
@@ -239,11 +250,20 @@
    "authors": "A Mellit, N Blasuttigh, S Pastore, M Zennaro, AM Pavan",
    "venue": "IEEE Transactions on Industry Applications 61 (5), 8158-8169",
    "year": "2025",
-   "cites": 14,
+   "cites": 15,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:4X0JR2_MtJMC",
    "areas": [
     "tinyml"
    ]
+  },
+  {
+   "title": "A Micro-Credential Pathway to Safer and More Reliable Engineering for Industry 4.0",
+   "authors": "NF Abdullah, A Abu-Samah, S Heidary, IH Zulkifli, R Ibrahim, N Subhi, ...",
+   "venue": "11th Research in Engineering Education Symposium, REES 2025, Regional…",
+   "year": "2025",
+   "cites": 0,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:7wO8s98CvbsC",
+   "areas": []
   },
   {
    "title": "Naïve Bayes Based Android Adaptive User Authentication Prototype for Young Internet of Medical Things Users",
@@ -299,7 +319,7 @@
    "authors": "V Ninkovic, D Vukobratovic, D Miskovic, M Zennaro",
    "venue": "IEEE Internet of Things Journal 12 (5), 5305-5319",
    "year": "2024",
-   "cites": 23,
+   "cites": 24,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:gKiMpY-AVTkC",
    "areas": []
   },
@@ -357,7 +377,7 @@
    "authors": "MA Imran, M Zennaro, OR Popoola, L Chiaraviglio, H Zhang, P Manzoni, ...",
    "venue": "Proceedings of the IEEE 112 (7), 912-945",
    "year": "2024",
-   "cites": 86,
+   "cites": 87,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:a3BOlSfXSfwC",
    "areas": []
   },
@@ -408,7 +428,7 @@
    "authors": "SB Chougule, BS Chaudhari, SN Ghorpade, M Zennaro",
    "venue": "World Electric Vehicle Journal 15 (2), 39",
    "year": "2024",
-   "cites": 70,
+   "cites": 72,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:ODE9OILHJdcC",
    "areas": []
   },
@@ -417,7 +437,7 @@
    "authors": "D Mendez, M Zennaro, M Altayeb, P Manzoni",
    "venue": "2024 IEEE 21st Consumer Communications & Networking Conference (CCNC), 1-6",
    "year": "2024",
-   "cites": 13,
+   "cites": 12,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:yMeIxYmEMEAC",
    "areas": [
     "tinyml"
@@ -448,7 +468,7 @@
    "authors": "BS Chaudhari, SN Ghorpade, M Zennaro, R Paškauskas",
    "venue": "TinyML for Edge Intelligence in IoT and LPWAN Networks, 1-12",
    "year": "2024",
-   "cites": 11,
+   "cites": 12,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:Ehil0879vHcC",
    "areas": [
     "tinyml"
@@ -497,7 +517,7 @@
    "authors": "O Atanane, A Mourhir, N Benamar, M Zennaro",
    "venue": "Sensors 23 (22), 9210",
    "year": "2023",
-   "cites": 67,
+   "cites": 68,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:yFnVuubrUp4C",
    "areas": [
     "tinyml"
@@ -595,7 +615,7 @@
    "authors": "M Altayeb, M Zennaro, M Rovai",
    "venue": "Proceedings of the 2022 ACM Conference on Information Technology for Social…",
    "year": "2022",
-   "cites": 17,
+   "cites": 18,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:DUooU5lO8OsC",
    "areas": [
     "tinyml"
@@ -606,7 +626,7 @@
    "authors": "IN Mihigo, M Zennaro, A Uwitonze, J Rwigema, M Rovai",
    "venue": "Sensors 22 (14), 5174",
    "year": "2022",
-   "cites": 76,
+   "cites": 78,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:0izLItjtcgwC",
    "areas": [
     "tinyml"
@@ -617,7 +637,7 @@
    "authors": "NM Pradhan, BS Chaudhari, M Zennaro",
    "venue": "IEEE Access 10, 71566-71575",
    "year": "2022",
-   "cites": 35,
+   "cites": 37,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:anf4URPfarAC",
    "areas": []
   },
@@ -626,7 +646,7 @@
    "authors": "SS Musa, M Zennaro, M Libsie, E Pietrosemoli",
    "venue": "Future Internet 14 (7), 192",
    "year": "2022",
-   "cites": 40,
+   "cites": 39,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:FAceZFleit8C",
    "areas": []
   },
@@ -684,7 +704,7 @@
    "authors": "SS Musa, M Zennaro, M Libsie, E Pietrosemoli",
    "venue": "Sensors 22 (4), 1387",
    "year": "2022",
-   "cites": 50,
+   "cites": 51,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:86PQX7AUzd4C",
    "areas": []
   },
@@ -713,7 +733,7 @@
    "authors": "SO Ooko, MM Ogore, J Nsenga, M Zennaro",
    "venue": "2021 IEEE Globecom Workshops (GC Wkshps), 1-6",
    "year": "2021",
-   "cites": 45,
+   "cites": 46,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:PVjk1bu6vJQC",
    "areas": [
     "tinyml"
@@ -805,7 +825,7 @@
    "authors": "MJ Sule, M Zennaro, G Thomas",
    "venue": "Technology in Society 67, 101734",
    "year": "2021",
-   "cites": 123,
+   "cites": 128,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:HbR8gkJAVGIC",
    "areas": []
   },
@@ -961,7 +981,7 @@
    "venue": "Proceedings of the 1st Workshop on Experiences with the Design and…",
    "year": "2020",
    "cites": 15,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:hMsQuOkrut0C",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:hMsQuOkrut0C",
    "areas": []
   },
   {
@@ -970,7 +990,7 @@
    "venue": "Proceedings of the 1st Workshop on Experiences with the Design and…",
    "year": "2020",
    "cites": 14,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:ILKRHgRFtOwC",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:ILKRHgRFtOwC",
    "areas": []
   },
   {
@@ -1023,7 +1043,7 @@
    "authors": "M Kuradusenge, S Kumaran, M Zennaro",
    "venue": "International journal of environmental research and public health 17 (11), 4147",
    "year": "2020",
-   "cites": 113,
+   "cites": 116,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:BwyfMAYsbu0C",
    "areas": [
     "weather"
@@ -1034,7 +1054,7 @@
    "authors": "AM Cardenas, MK Nakamura Pinto, E Pietrosemoli, M Zennaro, ...",
    "venue": "Mobile networks and applications 25 (3), 961-968",
    "year": "2020",
-   "cites": 44,
+   "cites": 45,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:fEOibwPWpKIC",
    "areas": []
   },
@@ -1070,7 +1090,7 @@
    "authors": "BS Chaudhari, M Zennaro, S Borkar",
    "venue": "Future Internet 12 (3), 46",
    "year": "2020",
-   "cites": 433,
+   "cites": 436,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:vDijr-p_gm4C",
    "areas": []
   },
@@ -1079,7 +1099,7 @@
    "authors": "SN Ghorpade, M Zennaro, BS Chaudhari",
    "venue": "IEEE Transactions on Intelligent Transportation Systems 22 (2), 1217-1224",
    "year": "2020",
-   "cites": 98,
+   "cites": 99,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:EkHepimYqZsC",
    "areas": []
   },
@@ -1234,7 +1254,7 @@
    "authors": "N Jovalekic, V Drndarevic, E Pietrosemoli, I Darby, M Zennaro",
    "venue": "Sensors 18 (9), 2853",
    "year": "2018",
-   "cites": 92,
+   "cites": 95,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:uLbwQdceFCQC",
    "areas": []
   },
@@ -1796,7 +1816,7 @@
    "authors": "L Leakey, T Dzambazova, E Canessa, C Fonda, M Zennaro",
    "venue": "Low-cost 3d printing for Science, Education and Sustainable Development, 159-162",
    "year": "2013",
-   "cites": 18,
+   "cites": 17,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:EYYDruWGBe4C",
    "areas": []
   },
@@ -1869,7 +1889,7 @@
    "venue": "2012 Global Information Infrastructure and Networking Symposium (GIIS), 1-4",
    "year": "2012",
    "cites": 9,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:NaGl4SEjCO4C",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:NaGl4SEjCO4C",
    "areas": []
   },
   {
@@ -1878,7 +1898,7 @@
    "venue": "2012 IEEE Global Humanitarian Technology Conference, 417-422",
    "year": "2012",
    "cites": 10,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:j3f4tGmQtD8C",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:j3f4tGmQtD8C",
    "areas": []
   },
   {
@@ -1940,7 +1960,7 @@
    "authors": "M Nkoloma, M Zennaro, A Bagula",
    "venue": "Proceedings of ITU Kaleidoscope 2011: The Fully Networked Human?-Innovations…",
    "year": "2011",
-   "cites": 39,
+   "cites": 40,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:-f6ydRqryjwC",
    "areas": []
   },
@@ -1949,7 +1969,7 @@
    "authors": "H Ntareme, M Zennaro, B Pehrson",
    "venue": "Proceedings of the 3rd Extreme Conference on Communication: The Amazon…",
    "year": "2011",
-   "cites": 95,
+   "cites": 96,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:_kc_bZDykSQC",
    "areas": [
     "dtn"
@@ -2016,7 +2036,7 @@
    "authors": "M Zennaro, A Bagula, D Gascon, AB Noveleta",
    "venue": "Proceedings of the 4th ACM Workshop on Networked Systems for Developing…",
    "year": "2010",
-   "cites": 52,
+   "cites": 53,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:9ZlFYXVOiuMC",
    "areas": []
   },
