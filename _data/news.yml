@@ -15,6 +15,16 @@
     machine learning directly on low-cost sensors in fields, orchards and storage sites. The meeting
     will feed into an IAEA White Paper on AI-enabled radiation technologies.
 
+- date: "2026-11-02"
+  title: "Our mosquito detector in the UNESCO Courier"
+  source: "UNESCO Courier"
+  url: https://courier.unesco.org/en/articles/trieste-theoretical-physics-opens-new-frontiers
+  text: >-
+    The UNESCO Courier article "In Trieste, theoretical physics opens new frontiers" describes the
+    work of ICTP's Science, Technology and Innovation Unit on low-power AI for developing countries.
+    It cites our TinyML project that classifies mosquitoes by the sound of their wingbeats, built to
+    support malaria surveillance and research.
+
 - date: "2026-10-15"
   title: "Sense, Think, Transmit: TinyML and LoRaWAN for environmental scientists"
   source: "LinkedIn"
