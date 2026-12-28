@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "scholar_id": "qOtlP1AAAAAJ",
- "citations": 5660,
+ "citations": 5678,
  "h_index": 38,
- "i10_index": 108,
+ "i10_index": 109,
  "papers": [
   {
    "title": "Micro-credential for Industry 4.0: engineering safety and reliability with integrated machine learning and soft skills",
@@ -12,6 +12,15 @@
    "year": "2026",
    "cites": 6,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:QD3KBmkZPeQC",
+   "areas": []
+  },
+  {
+   "title": "Event-Gated Federated Learning for Soil-Water Forecasting Across Heterogeneous Agricultural Sensor Networks",
+   "authors": "R Mwawado, D Hanyurwimfura, J Nsenga, D Kandamali, M Zennaro",
+   "venue": "IEEE Access",
+   "year": "2026",
+   "cites": 0,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:7H_MAutzIkAC",
    "areas": []
   },
   {
@@ -24,12 +33,12 @@
    "areas": []
   },
   {
-   "title": "Development of a low cost IoT framework for continuous surface water quality monitoring in Nigeria",
-   "authors": "S Gizaw, A Oyewale, C Onime, K Obodo, A Okoya, A Akinyele, S Oloyede, ...",
-   "venue": "Discover Water 6 (1), 87",
+   "title": "Reliability-aware federated ordinal learning for weekly irrigation management zone prediction on edge nodes",
+   "authors": "R Mwawado, J Nsenga, M Zennaro, D Hanyurwimfura, A Morellos, ...",
+   "venue": "Smart Agricultural Technology 15, 102460",
    "year": "2026",
    "cites": 0,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:43bX7VzcjpAC",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:nRpfm8aw39MC",
    "areas": []
   },
   {
@@ -86,12 +95,21 @@
    ]
   },
   {
-   "title": "Reliability-aware federated ordinal learning for weekly irrigation management zone prediction on edge nodes",
-   "authors": "R Mwawado, J Nsenga, M Zennaro, D Hanyurwimfura, A Morellos, ...",
-   "venue": "Smart Agricultural Technology, 102460",
+   "title": "Developing a Neural Network Aware Communication Framework for IoT devices",
+   "authors": "R Fatah, R Aloraini, C Onime, M Zennaro",
+   "venue": "",
    "year": "2026",
    "cites": 0,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:nRpfm8aw39MC",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:wKETBy42zhYC",
+   "areas": []
+  },
+  {
+   "title": "Development of a low cost IoT framework for continuous surface water quality monitoring in Nigeria",
+   "authors": "S Gizaw, A Oyewale, C Onime, K Obodo, A Okoya, A Akinyele, S Oloyede, ...",
+   "venue": "Discover Water",
+   "year": "2026",
+   "cites": 0,
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:43bX7VzcjpAC",
    "areas": []
   },
   {
@@ -230,7 +248,7 @@
    "authors": "AN Mulatu, M Zennaro, F Gared, P TV",
    "venue": "Scientific African 29, e02798",
    "year": "2025",
-   "cites": 5,
+   "cites": 6,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:U4n9YNQMCAIC",
    "areas": []
   },
@@ -377,7 +395,7 @@
    "authors": "R Mwawado, M Zennaro, J Nsenga, D Hanyurwimfura",
    "venue": "2024 11th International Conference on Internet of Things: Systems…",
    "year": "2024",
-   "cites": 10,
+   "cites": 11,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:5icHVeHT4IsC",
    "areas": []
   },
@@ -386,7 +404,7 @@
    "authors": "MA Imran, M Zennaro, OR Popoola, L Chiaraviglio, H Zhang, P Manzoni, ...",
    "venue": "Proceedings of the IEEE 112 (7), 912-945",
    "year": "2024",
-   "cites": 89,
+   "cites": 90,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:a3BOlSfXSfwC",
    "areas": []
   },
@@ -437,7 +455,7 @@
    "authors": "SB Chougule, BS Chaudhari, SN Ghorpade, M Zennaro",
    "venue": "World Electric Vehicle Journal 15 (2), 39",
    "year": "2024",
-   "cites": 72,
+   "cites": 73,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:ODE9OILHJdcC",
    "areas": []
   },
@@ -635,7 +653,7 @@
    "authors": "IN Mihigo, M Zennaro, A Uwitonze, J Rwigema, M Rovai",
    "venue": "Sensors 22 (14), 5174",
    "year": "2022",
-   "cites": 81,
+   "cites": 80,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:0izLItjtcgwC",
    "areas": [
     "tinyml"
@@ -691,7 +709,7 @@
    "authors": "M Zennaro, B Plancher, V Janapa Reddi",
    "venue": "The UN 7th Multistakeholder Forum on Science, Technology and Innovation for…",
    "year": "2022",
-   "cites": 7,
+   "cites": 8,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:OTTXONDVkokC",
    "areas": [
     "tinyml"
@@ -702,7 +720,7 @@
    "authors": "J Habiyaremye, M Zennaro, C Mikeka, E Masabo",
    "venue": "Proceedings of the 2022 14th International Conference on Machine Learning…",
    "year": "2022",
-   "cites": 5,
+   "cites": 6,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:_FM0Bhl9EiAC",
    "areas": [
     "tinyml"
@@ -834,7 +852,7 @@
    "authors": "MJ Sule, M Zennaro, G Thomas",
    "venue": "Technology in Society 67, 101734",
    "year": "2021",
-   "cites": 131,
+   "cites": 133,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:HbR8gkJAVGIC",
    "areas": []
   },
@@ -926,7 +944,7 @@
    "authors": "Z Sohou",
    "venue": "Mediterranean Marine Science",
    "year": "2021",
-   "cites": 30,
+   "cites": 31,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:oNZyr7d5Mn4C",
    "areas": []
   },
@@ -963,7 +981,7 @@
    "venue": "Future Internet 12 (12), 224",
    "year": "2020",
    "cites": 73,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:lmc2jWPfTJgC",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:lmc2jWPfTJgC",
    "areas": []
   },
   {
@@ -972,7 +990,7 @@
    "venue": "Information 11 (11), 524",
    "year": "2020",
    "cites": 10,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:tuHXwOkdijsC",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:tuHXwOkdijsC",
    "areas": []
   },
   {
@@ -1034,7 +1052,7 @@
    "authors": "MJ Sule, M Zennaro, JG Gogwim, C Onime",
    "venue": "Proceedings of the 6th EAI International Conference on Smart Objects and…",
    "year": "2020",
-   "cites": 0,
+   "cites": 1,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:KUbvn5osdkgC",
    "areas": []
   },
@@ -1099,7 +1117,7 @@
    "authors": "BS Chaudhari, M Zennaro, S Borkar",
    "venue": "Future Internet 12 (3), 46",
    "year": "2020",
-   "cites": 441,
+   "cites": 443,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:vDijr-p_gm4C",
    "areas": []
   },
@@ -1117,7 +1135,7 @@
    "authors": "M Zennaro, C Pelsser, F Albinet, P Manzoni",
    "venue": "2020 IEEE 17th Annual Consumer Communications & Networking Conference (CCNC…",
    "year": "2020",
-   "cites": 9,
+   "cites": 10,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:zLWjf1WUPmwC",
    "areas": []
   },
@@ -1429,7 +1447,7 @@
    "authors": "MNS Miazi, Z Erasmus, MA Razzaque, M Zennaro, A Bagula",
    "venue": "2016 5th International Conference on Informatics, Electronics and Vision…",
    "year": "2016",
-   "cites": 93,
+   "cites": 94,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:wbdj-CoPYUoC",
    "areas": []
   },
@@ -1537,7 +1555,7 @@
    "authors": "A Bagula, L Castelli, M Zennaro",
    "venue": "Sensors 15 (7), 15443-15467",
    "year": "2015",
-   "cites": 214,
+   "cites": 215,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:tOudhMTPpwUC",
    "areas": []
   },
@@ -1780,7 +1798,7 @@
    "authors": "M Mafuta, M Zennaro, A Bagula, G Ault, H Gombachika, T Chadza",
    "venue": "International Journal of Distributed Sensor Networks 9 (5), 150703",
    "year": "2013",
-   "cites": 189,
+   "cites": 190,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:_Qo2XoVZTnwC",
    "areas": []
   },
@@ -1789,7 +1807,7 @@
    "authors": "E Canessa, C Fonda, M Zennaro, N Deadline",
    "venue": "Low-Cost 3D Printing 11 (1)",
    "year": "2013",
-   "cites": 342,
+   "cites": 343,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:cFHS6HbyZ2cC",
    "areas": []
   },
@@ -1825,7 +1843,7 @@
    "authors": "L Leakey, T Dzambazova, E Canessa, C Fonda, M Zennaro",
    "venue": "Low-cost 3d printing for Science, Education and Sustainable Development, 159-162",
    "year": "2013",
-   "cites": 17,
+   "cites": 18,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:EYYDruWGBe4C",
    "areas": []
   },
@@ -1871,7 +1889,7 @@
    "venue": "",
    "year": "2013",
    "cites": 1,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:f2IySw72cVMC",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:f2IySw72cVMC",
    "areas": []
   },
   {
@@ -1880,7 +1898,7 @@
    "venue": "Proceedings of LAK 2013. Workshop on Analytics on Video-based Learning, 29-33",
    "year": "2013",
    "cites": 8,
-   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:35N4QoGY0k4C",
+   "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:35N4QoGY0k4C",
    "areas": []
   },
   {
@@ -2274,7 +2292,7 @@
    "authors": "E Cannesa, M Zennaro",
    "venue": "Centro de Cl̀culo Cientf̕ico de la Universidad de Los Andes (CeCalCULA)",
    "year": "2008",
-   "cites": 30,
+   "cites": 31,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&cstart=200&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:2osOgNQ5qMEC",
    "areas": []
   },
