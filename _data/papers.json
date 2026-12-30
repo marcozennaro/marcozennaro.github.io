@@ -21,7 +21,9 @@
    "year": "2026",
    "cites": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:7H_MAutzIkAC",
-   "areas": []
+   "areas": [
+    "tinyml"
+   ]
   },
   {
    "title": "Hybrid LoRa system for community messaging and flood warning in challenging terrain and foliage environments",
@@ -39,7 +41,9 @@
    "year": "2026",
    "cites": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:nRpfm8aw39MC",
-   "areas": []
+   "areas": [
+    "tinyml"
+   ]
   },
   {
    "title": "ECG Characterization via Autocorrelation and Embedded Machine Learning for Classification of Sinus Rhythm and Atrial Fibrillation",
@@ -101,7 +105,9 @@
    "year": "2026",
    "cites": 0,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:wKETBy42zhYC",
-   "areas": []
+   "areas": [
+    "tinyml"
+   ]
   },
   {
    "title": "Development of a low cost IoT framework for continuous surface water quality monitoring in Nigeria",
@@ -397,7 +403,9 @@
    "year": "2024",
    "cites": 11,
    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qOtlP1AAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=qOtlP1AAAAAJ:5icHVeHT4IsC",
-   "areas": []
+   "areas": [
+    "tinyml"
+   ]
   },
   {
    "title": "Exploring the boundaries of connected systems: communications for hard-to-reach areas and extreme conditions",
